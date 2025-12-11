@@ -1,0 +1,4 @@
+# Ignore Jupyter Notebook checkpoint directories
+.ipynb_checkpoints/
+# Ignore the entire directory containing environment variables and secrets
+.env/
